@@ -3,7 +3,7 @@
   <spriteName>s_g</spriteName>
   <solid>-1</solid>
   <visible>-1</visible>
-  <depth>0</depth>
+  <depth>-100</depth>
   <persistent>0</persistent>
   <parentName>&lt;undefined&gt;</parentName>
   <maskName>&lt;undefined&gt;</maskName>
@@ -37,6 +37,30 @@ else if global.velocidade &gt; 0.5
       </action>
     </event>
     <event eventtype="2" enumb="0">
+      <action>
+        <libid>1</libid>
+        <id>211</id>
+        <kind>0</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>0</useapplyto>
+        <exetype>1</exetype>
+        <functionname>action_sound</functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>6</kind>
+            <sound>souJogo</sound>
+          </argument>
+          <argument>
+            <kind>3</kind>
+            <string>1</string>
+          </argument>
+        </arguments>
+      </action>
       <action>
         <libid>1</libid>
         <id>603</id>
@@ -108,13 +132,13 @@ if keyboard_check(ord('L')) score -= 10
           <argument>
             <kind>1</kind>
             <string>
-if keyboard_check(vk_left) 
-    direction = 180
-if keyboard_check(vk_right) 
+if global.direcao[0]
     direction = 0
-if keyboard_check(vk_up) 
+if global.direcao[1]
     direction = 90
-if keyboard_check(vk_down) 
+if global.direcao[2]
+    direction = 180
+if global.direcao[3]
     direction = 270
 
 if direction != 45
@@ -932,6 +956,60 @@ score--
           <argument>
             <kind>4</kind>
             <string>2</string>
+          </argument>
+        </arguments>
+      </action>
+    </event>
+    <event eventtype="8" enumb="0">
+      <action>
+        <libid>1</libid>
+        <id>500</id>
+        <kind>0</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>0</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring>draw_self();</codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+      </action>
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>/*controle = ""
+for(i = 0; i &lt; 32; i++) {
+    controle += string(i) + " " + string(joystick_check_button(1,i))
+    if i mod 4 = 0
+        controle += "#"
+}
+    
+draw_set_font(fonPequena)
+draw_text(320,240,controle)*/
+draw_set_font(fonMedia)
+invertido = global.y &lt; 240 
+draw_set_colour(c_red)
+draw_text(427,64 + invertido * 352,"ENERGY#" + string(score))
+draw_set_colour(c_white)
+draw_text(425,64 + invertido * 352,"ENERGY#" + string(score))
+
+if score &lt; 0
+    score = 0
+</string>
           </argument>
         </arguments>
       </action>

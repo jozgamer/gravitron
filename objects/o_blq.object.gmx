@@ -147,7 +147,7 @@
         <arguments>
           <argument>
             <kind>6</kind>
-            <sound>souJogo</sound>
+            <sound>souExplosao</sound>
           </argument>
           <argument>
             <kind>3</kind>

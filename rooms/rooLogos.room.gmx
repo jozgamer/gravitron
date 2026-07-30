@@ -52,6 +52,7 @@
   </views>
   <instances>
     <instance objName="object62" x="427" y="240" name="inst_8496AC64" locked="0" code="" scaleX="1" scaleY="1" colour="4294967295" rotation="0"/>
+    <instance objName="objControle" x="160" y="96" name="inst_C9C34B68" locked="0" code="" scaleX="1" scaleY="1" colour="4294967295" rotation="0"/>
   </instances>
   <tiles/>
   <PhysicsWorld>0</PhysicsWorld>

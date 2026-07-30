@@ -69,17 +69,18 @@
   <paths name="paths"/>
   <scripts name="scripts">
     <script>scripts\scrEnviarPontuacao.gml</script>
+    <script>scripts\scrControle.gml</script>
   </scripts>
   <fonts name="fonts">
-    <font>fonts\Grande</font>
-    <font>fonts\Media</font>
+    <font>fonts\fonGrande</font>
+    <font>fonts\fonMedia</font>
+    <font>fonts\fonPequena</font>
   </fonts>
   <objects name="objects">
     <objects name="Principal">
       <object>objects\objGravitron</object>
       <object>objects\efeGravitron</object>
       <object>objects\objSaida</object>
-      <object>objects\SISTEMA</object>
       <object>objects\ESPINHO</object>
       <object>objects\START</object>
       <object>objects\PLACAR</object>
@@ -106,9 +107,9 @@
     <object>objects\objBlocoSumindo</object>
     <object>objects\objEspinho</object>
     <object>objects\object53</object>
+    <object>objects\objControle</object>
   </objects>
   <rooms name="rooms">
-    <room>rooms\rooLogos</room>
     <room>rooms\rooMenu</room>
     <room>rooms\rooEspiral</room>
     <room>rooms\rooLabirinto</room>
