@@ -70,6 +70,7 @@
   <scripts name="scripts">
     <script>scripts\scrEnviarPontuacao.gml</script>
     <script>scripts\scrControle.gml</script>
+    <script>scripts\scrBotao.gml</script>
   </scripts>
   <fonts name="fonts">
     <font>fonts\fonGrande</font>

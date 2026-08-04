@@ -26,6 +26,7 @@
           <argument>
             <kind>1</kind>
             <string>indice = 0
+
 </string>
           </argument>
         </arguments>
@@ -72,13 +73,13 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>if global.direcao[3]
+            <string>if global.direcaoPressionada[3]
     indice = (indice + 1) mod 2 
     
-if global.direcao[1]
+if global.direcaoPressionada[1]
     indice = (2 + indice - 1) mod 2
     
-if global.botao[0] 
+if global.botaoPressionado[0] 
     if indice = 0 {
         global.fases = 0
         global.mortes = 0

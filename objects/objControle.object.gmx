@@ -25,11 +25,21 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>global.botao[0] = false
-global.direcao[0] = false
-global.direcao[1] = false
-global.direcao[2] = false
-global.direcao[3] = false
+            <string>global.botao[0] = 0
+global.botaoPressionado[0] = 0
+global.botaoAnterior[0] = 0
+global.direcao[0] = 0
+global.direcao[1] = 0
+global.direcao[2] = 0
+global.direcao[3] = 0
+global.direcaoPressionada[0] = 0
+global.direcaoPressionada[1] = 0
+global.direcaoPressionada[2] = 0
+global.direcaoPressionada[3] = 0
+global.direcaoAnterior[0] = 0
+global.direcaoAnterior[1] = 0
+global.direcaoAnterior[2] = 0
+global.direcaoAnterior[3] = 0
 </string>
           </argument>
         </arguments>

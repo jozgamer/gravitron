@@ -30,3 +30,11 @@ global.direcao[3] = keyboard_check_pressed(vk_down)
     //or joystick_direction(1) = vk_numpad2
     or joystick_ypos(1) > 0.75
     or joystick_rpos(1) > 0.75
+    
+global.botaoPressionado[0] = global.botao[0] and !global.botaoAnterior[0] 
+global.botaoAnterior[0] = global.botao[0] 
+
+for (i = 0; i < 4; i++) {
+    global.direcaoPressionada[i] = global.direcao[i] and !global.direcaoAnterior[i]
+    global.direcaoAnterior[i] = global.direcao[i]
+}
